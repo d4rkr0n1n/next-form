@@ -33,7 +33,7 @@ export default function VibeForm() {
 
   if (showSuccess) {
     return (
-      <div className="animate-pop rounded-[2rem] border-[3px] border-black bg-[#b8ff5c] p-8 text-center shadow-[8px_8px_0_0_#000]">
+      <div className="animate-pop rounded-4xl border-[3px] border-black bg-[#b8ff5c] p-8 text-center shadow-[8px_8px_0_0_#000]">
         <div className="text-6xl">🎉</div>
         <h2 className="mt-4 text-3xl font-black tracking-tight text-black">
           {state.message}
@@ -63,7 +63,7 @@ export default function VibeForm() {
     <form
       action={formAction}
       noValidate
-      className="space-y-6 rounded-[2rem] border-[3px] border-black bg-[#c9b8ff] p-6 shadow-[8px_8px_0_0_#000] sm:p-8"
+      className="space-y-6 rounded-4xl border-[3px] border-black bg-[#c9b8ff] p-6 shadow-[8px_8px_0_0_#000] sm:p-8"
     >
       {state.message && !fresh && (
         <div className="rounded-2xl border-[3px] border-black bg-[#ff5c8a] px-4 py-3 font-bold text-black">
